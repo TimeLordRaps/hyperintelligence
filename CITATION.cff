@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it using the metadata below."
+title: "hyperintelligence: Foundational Ontology and Constraints for the Hyperintelligence Research Program"
+type: software
+authors:
+  - family-names: "Roost"
+    given-names: "Tyler"
+    alias: "TimeLordRaps"
+repository-code: "https://github.com/TimeLordRaps/hyperintelligence"
+abstract: "Foundational ontology, canonical terminology registry, cross-disciplinary constraints (hypermath, hyperlogic, hyperphysics, hyperethics), shared provenance schema, Lean 4 formalizations, and reference models for the Hyperintelligence Research Program."
+keywords:
+  - hyperintelligence
+  - intellidynamics
+  - formal-verification
+  - lean4
+  - ai-foundations
+  - provenance
+version: 0.1.0
+date-released: 2026-12-25

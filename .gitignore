@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.olean
+.lake/
+build/
+dist/
+*.egg-info/
+.env
+*.secret
