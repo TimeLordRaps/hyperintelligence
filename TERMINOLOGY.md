@@ -24,3 +24,36 @@ All terms carry stable `HI-DEF-*` identifiers and explicit provenance. Sibling d
 | `HI-DEF-018` | **Paradox Debt** | Structured record attached to a gated shadow state naming the exact violated close, conflict condition, and step where re-entry was blocked. | `ORIGINAL_DEFINITION` | `[FRAME]` | Generalization of `CloseDebt` in `TimeLordRaps/hyperlogic` |
 | `HI-DEF-019` | **Graded Paradox Lattice (`Z₂ⁿ`)** | Boolean-product verdict space extending the 3-bit classical floor `(Base, Joint, Convergence)` (`Z₂³`, 8 states) with additional semantic coordinates such as order-dependence `b3` (`Z₂⁴`, 16 states). | `ORIGINAL_DEFINITION` | `[FRAME]` | Program formalization |
 | `HI-DEF-020` | **Static Conjunction Monotonicity Obstruction** | Theorem that under static single-formula conjunction, `¬ BaseSat ∧ JointSat` (`SHADOW_PARADOX` / `MIRROR_PARADOX`) is unreachable; reaching them requires generational/evolutionary evaluation over distinct candidates. | `FORMALLY_VERIFIED_RESULT` | `[FORM]` | `ParadoxFoundations.lean` |
+
+## Terms with more than one recorded meaning
+
+Sources are public repositories, listed with commits in
+[`provenance/EXISTING_RESEARCH.md`](provenance/EXISTING_RESEARCH.md). How the uses relate has not been decided.
+
+**Intellidynamics**
+
+1. The certified-intellidynamics fragment in
+   [`metamathethicology`](https://github.com/TimeLordRaps/metamathethicology) (`certified_intellidynamics.py`,
+   `docs/certified-intellidynamics/`): a finite, proof-carrying fragment with an ACCEPTED / REJECTED / UNKNOWN
+   checker. Its own summary says it is not a universal agent-safety theorem.
+2. The [`intellidynamics`](https://github.com/TimeLordRaps/intellidynamics) repository: a literature synthesis.
+
+The second use does not replace the first.
+
+**Will**
+
+1. Owner form, six components: `W_a(t) = <P_a(t), N_a(t), F_a(t), I_a(t), V_a(t), R_a(t)>` (evidential past,
+   present verification and agency, future attractor, conserved agency structure, contextual adaptation,
+   coherence relations).
+2. Current [`hyperethics`](https://github.com/TimeLordRaps/hyperethics) L2: will is time x relation x
+   invariance, each will a point. The six-entry records remain as `hyperethics.legacy_will`.
+
+The scalar will `w` of the minimal RVO model is neither of these.
+
+**Symbols `V`, `F`, `I`**
+
+| Symbol | In the six-component will | In the programme specification |
+|---|---|---|
+| `V` | contextual adaptation | valence |
+| `F` | future attractor | governing transition dynamics |
+| `I` | conserved agency structure | cognitive capacity vector |
