@@ -48,7 +48,8 @@ The second use does not replace the first.
 2. Current [`hyperethics`](https://github.com/TimeLordRaps/hyperethics) L2: will is time x relation x
    invariance, each will a point. The six-entry records remain as `hyperethics.legacy_will`.
 
-The scalar will `w` of the minimal RVO model is neither of these.
+Neither the operational will `W` (`AID-DEF-008`) nor the will `w` of the minimal RVO model (`RVO-DEF-002`; a scalar,
+and a vector in its round 5) is either of these.
 
 **Symbols `V`, `F`, `I`**
 
